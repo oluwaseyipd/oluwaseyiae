@@ -1,9 +1,10 @@
+import 'server-only';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 
 export const isSupabaseConfigured = () => {
-  return !!supabaseUrl && !!supabaseAnonKey;
+  return !!supabaseUrl && !!supabaseKey;
 };
 
 export async function fetchFromSupabase<T>(
@@ -16,14 +17,15 @@ export async function fetchFromSupabase<T>(
 
   const url = `${supabaseUrl}/rest/v1/${path}`;
   const headers = {
-    "apikey": supabaseAnonKey!,
-    "Authorization": `Bearer ${supabaseAnonKey}`,
+    "apikey": supabaseKey!,
+    "Authorization": `Bearer ${supabaseKey}`,
     "Content-Type": "application/json",
     "Prefer": "return=representation",
     ...options.headers,
   } as HeadersInit;
 
   const response = await fetch(url, {
+    cache: 'no-store',
     ...options,
     headers,
   });

@@ -92,7 +92,7 @@ export const projects: Project[] = [
     description:
       "A fast, responsive task and workspace manager with list and Kanban views, analytics, three themes, and Google sign-in. Built with a React 19 and TypeScript frontend connected to a Django REST API backend with PostgreSQL.",
     tech: ["React 19", "TypeScript", "TanStack Query", "Tailwind CSS", "Django REST", "PostgreSQL"],
-    liveUrl: "https://actaly.vercel.app",
+    liveUrl: "https://acta.oluwaseyiae.com",
     githubUrl: "https://github.com/oluwaseyipd/acta-frontend",
     backendUrl: "https://github.com/oluwaseyipd/Acta_backend",
     image: "/images/acta/home-hero.png",
@@ -186,7 +186,7 @@ export const projects: Project[] = [
         tools: ["Git & GitHub", "Vercel", "ESLint", "Postman"],
       },
       links: {
-        liveUrl: "https://actaly.vercel.app",
+        liveUrl: "https://acta.oluwaseyiae.com",
         githubUrl: "https://github.com/oluwaseyipd/acta-frontend",
         backendUrl: "https://github.com/oluwaseyipd/Acta_backend",
       },
